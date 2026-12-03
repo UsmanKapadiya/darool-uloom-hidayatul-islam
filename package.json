@@ -8,8 +8,8 @@
     "react-router-dom": "^7.17.0"
   },
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && vite build",
+    "dev": "vite",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "eslintConfig": {
